@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101116" />
+    <meta
+      name="description"
+      content="A modern, responsive calculator with keyboard support and calculation history."
+    />
+    <title>ALPHA — Modern Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Orbit calculator home">
+          <span class="brand-mark" aria-hidden="true">o</span>
+          <span>ALPHA<span class="brand-dot">.</span></span>
+        </a>
+        <div class="topbar-actions">
+          <span class="keyboard-hint">KEYBOARD READY</span>
+          <button
+            class="icon-button theme-toggle"
+            type="button"
+            aria-label="Switch to light mode"
+            title="Toggle color theme"
+          >
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+              ></path>
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.2 15.6A8.5 8.5 0 0 1 8.4 3.8 8.5 8.5 0 1 0 20.2 15.6Z"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="Calculator">
+        <div class="calculator-card">
+          <div class="calculator-heading">
+            <div>
+              <p class="eyebrow">EVERYDAY CALCULATOR</p>
+              <h1>Make it add up.</h1>
+            </div>
+            <span class="live-indicator"><span></span> READY</span>
+          </div>
+
+          <section class="display" aria-label="Calculator display">
+            <div class="display-meta">
+              <span class="display-label">YOUR EXPRESSION</span>
+              <span class="display-memory" aria-live="polite"></span>
+            </div>
+            <div
+              class="expression"
+              aria-live="polite"
+              aria-label="Expression"
+            ></div>
+            <div class="result-row">
+              <span class="result-currency" aria-hidden="true">=</span>
+              <output class="result" aria-live="polite" aria-atomic="true"
+                >0</output
+              >
+              <button
+                class="copy-result icon-button"
+                type="button"
+                aria-label="Copy result"
+                title="Copy result"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="8" y="8" width="12" height="12" rx="2"></rect>
+                  <path
+                    d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <p class="error-message" role="status" aria-live="polite"></p>
+          </section>
+
+          <div class="keypad" role="group" aria-label="Calculator keys">
+            <button
+              class="key key-utility"
+              type="button"
+              data-action="clear"
+              aria-label="Clear all"
+            >
+              AC
+            </button>
+            <button
+              class="key key-utility"
+              type="button"
+              data-action="sign"
+              aria-label="Toggle sign"
+            >
+              ±
+            </button>
+            <button
+              class="key key-utility"
+              type="button"
+              data-action="percent"
+              aria-label="Percent"
+            >
+              %
+            </button>
+            <button
+              class="key key-operator"
+              type="button"
+              data-action="operator"
+              data-value="/"
+              aria-label="Divide"
+            >
+              ÷
+            </button>
+
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="7"
+            >
+              7
+            </button>
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="8"
+            >
+              8
+            </button>
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="9"
+            >
+              9
+            </button>
+            <button
+              class="key key-operator"
+              type="button"
+              data-action="operator"
+              data-value="*"
+              aria-label="Multiply"
+            >
+              ×
+            </button>
+
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="4"
+            >
+              4
+            </button>
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="5"
+            >
+              5
+            </button>
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="6"
+            >
+              6
+            </button>
+            <button
+              class="key key-operator"
+              type="button"
+              data-action="operator"
+              data-value="-"
+              aria-label="Subtract"
+            >
+              −
+            </button>
+
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="1"
+            >
+              1
+            </button>
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="2"
+            >
+              2
+            </button>
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="3"
+            >
+              3
+            </button>
+            <button
+              class="key key-operator"
+              type="button"
+              data-action="operator"
+              data-value="+"
+              aria-label="Add"
+            >
+              +
+            </button>
+
+            <button
+              class="key key-backspace"
+              type="button"
+              data-action="backspace"
+              aria-label="Delete last character"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M9 5H20a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H9l-6-7 6-7Z"
+                ></path>
+                <path d="m12 9 6 6m0-6-6 6"></path>
+              </svg>
+            </button>
+            <button
+              class="key"
+              type="button"
+              data-action="digit"
+              data-value="0"
+            >
+              0
+            </button>
+            <button
+              class="key"
+              type="button"
+              data-action="decimal"
+              aria-label="Decimal point"
+            >
+              .
+            </button>
+            <button
+              class="key key-equals"
+              type="button"
+              data-action="equals"
+              aria-label="Equals"
+            >
+              =
+            </button>
+          </div>
+          <p class="keyboard-note">
+            TIP <span>·</span> You can use your keyboard, too
+          </p>
+        </div>
+
+        <aside class="history-card" aria-labelledby="history-title">
+          <div class="history-heading">
+            <div>
+              <p class="eyebrow">YOUR RECENT WORK</p>
+              <h2 id="history-title">History</h2>
+            </div>
+            <button class="text-button clear-history" type="button" disabled>
+              Clear
+            </button>
+          </div>
+          <ol class="history-list" aria-live="polite">
+            <li class="history-empty">
+              <span class="history-empty-icon" aria-hidden="true">↗</span>
+              <p>Your calculations will<br />show up here.</p>
+            </li>
+          </ol>
+          <div class="history-footer">
+            <span class="history-dot"></span>
+            <span>PRIVATE ON THIS DEVICE</span>
+          </div>
+        </aside>
+      </section>
+      <footer class="page-footer">
+        <span>THOUGHTFULLY MADE FOR THE EVERYDAY</span
+        ><span class="footer-divider">/</span><span>ALPHA CALCULATOR</span>
+      </footer>
+      <div class="toast" role="status" aria-live="polite"></div>
+    </main>
+  </body>
+</html>
